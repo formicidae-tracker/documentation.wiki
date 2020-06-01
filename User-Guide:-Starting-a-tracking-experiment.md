@@ -82,11 +82,10 @@ This creates a tar archive called `experiment_name.tar.gz`.
 5. Stop the climate script, type `Ctrl+C` in the terminal where the zeus instance is running.
 6. Un-power PCB boards and camera if not used for a while.
 
-## Further steps
+## Post-processing data
 The next step is to post-process the data in [fort-studio](https://github.com/formicidae-tracker/studio)
 
-## General terminal usage hints:
-* Stop process: ctrl+c
-* Ask for help of a command -h or --help. Also possible to use in some command specifications.
-* To open text file: gedit textfile.extension
-* For info on FORT and example data files inspect wiki github https://github.com/formicidae-
+## General terminal usage hints etc.:
+* Stop process: `Ctrl+C`
+* Print help for command: -h or --help (e.g. `leto-cli start -h`)
+* Standard text editor on ubuntu: gedit
