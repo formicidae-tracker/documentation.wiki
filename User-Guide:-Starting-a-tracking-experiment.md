@@ -2,8 +2,8 @@ A step to step guidance to set up a tracking experiment.
 ## Prepare the hardware:
 1. Ensure that the tracking host PC is running and connected to the serial bus of the tracking system, the LAN, the camera trigger and the camera.
 2. Ensure that the camera is connected (all 4 cables).
-3. If climate control is to be used, ensure that the water level in the tank is sufficient.
-4. Ensure that all PCD boards are powered up. In this start configuration, the exhaust fans should be running constantly.
+3. If climate control is going to be used, ensure that the water level in the tank is sufficient.
+4. Ensure that all PCB boards are powered up. In this start configuration, the exhaust fans should be running constantly.
 
 ## Get access to a tracking host:
 1. Connect a FORT setup laptop with LAN cable to the Tracking Systems (TS) network. Any PC with the following requirements can be used:
@@ -11,6 +11,7 @@ A step to step guidance to set up a tracking experiment.
 3. Debug hint: use `ping hostname.local` in a terminal to see if a host is reachable, in case it does not connect to remote desktop.
 
 ## Configure the climate (Zeus):
+[Climate configuration manual](User-Guide:-Controlling-Climate.md)
 1. Copy your prepare `.season` file directly via usb or `scp localfolder/file.season username@forthost.local:remotefolder/`. An example file can be obtained like this:
 ```sh
 wget https://raw.githubusercontent.com/formicidae-tracker/zeus/master/examples/simple.season
@@ -36,11 +37,11 @@ leto-cli scan
 ```sh
 leto-cli stop leto.hostname
 ```
-3. A tracking configuration file (`.yml`) is used to configure the details described here: xx An example can be obtained like this:
+3. A tracking configuration file (`.yml`) is used to configure the details described [here](link to config explanation). An example can be obtained like this:
 ```sh
 wget https://raw.githubusercontent.com/formicidae-tracker/leto/master/examples/tracking-experiment.yml
 ```
-4. Test-Mode (**will not record any data**): Prior to the experiment launch, the optics and the camera needs to be configured and adjusted. This process is described in xxx. Visual feedback on the image and tracking quality can be obtained in TEST-MODE by launching an experiment without experiment name (`experiment: `-line empty in the config file). This will open a live video feed with detection indication on the tracking host:
+4. Test-Mode (**will not record any data**): Prior to the experiment launch, the optics and the camera needs to be configured and adjusted. This process is described in [here](User-Guide:-Setting-up-the-camera-properly.md). Visual feedback on the image and tracking quality can be obtained in TEST-MODE by launching an experiment without experiment name (`experiment: `-line empty in the config file). This will open a live video feed with detection indication on the tracking host:
 ```sh
 leto-cli start -I leto.hostname tracking-experiment.yml
 ```
@@ -78,36 +79,14 @@ tar czvf experiment_name.tar.gz /data/fort-user/fort-experiments/experiment_name
 This creates a tar archive called `experiment_name.tar.gz`.
 4. Transfer the content of the tracking directory on the tracking host to the setup PC with the following command from the setup PC:
 `scp username@forthost.local:/data/fort-user/fort-experiments/experiment_name.tar.gz localfolder/`
-5. Stop the climate script:
-xxx
+5. Stop the climate script, type `Ctrl+C` in the terminal where the zeus instance is running.
 6. Un-power PCB boards and camera if not used for a while.
 
 ## Further steps
-The next step is to post-process the data in fort-studio
-
-## General notes:
-
-Between two contiguos tracking sessions -example in case of my experiment- :
-    • change climate dates and nest numbers in MASTER pc in lasius.season file (documents/adriano) in all 4 files. 
-    • stop all leto-cli processes on FORT setup pc.
-    • stop climate on MASTERS and re-run zeus -c lasius.season run all 4 times
-    • change nests in the box and swap honey (and drop sugar with syringe on top cotton) and apply red filters (bring brush, syringe, lid swapper sheet, clear lids).
-ADJUST FOCUS EVERYWHERE!
-    • change nest number and date for first nest in the name of the tracking-experiment-aw.yml and start  leto-cli process for first machine (evenfall) and repeat
-    • save data in HD: 
-Tracking data are in the MASTERS in /data/fort-user/fort-experiments
-
-If you use the GUI the root ("/") Can be found in Other Locations > Computer
-
-Climate data are in the specifed folder (top of climate file).
+The next step is to post-process the data in [fort-studio](https://github.com/formicidae-tracker/studio)
 
 ## General terminal usage hints:
 * Stop process: ctrl+c
 * Ask for help of a command -h or --help. Also possible to use in some command specifications.
 * To open text file: gedit textfile.extension
 * For info on FORT and example data files inspect wiki github https://github.com/formicidae-
-
-tracker/documentation/wiki
-    • Df  -h to get idea of space usage
-    • In the tracking file: Host display=TRUE to see video of experiment when you run it
-    • artemis -d is the command to restart artemis (linked to leto)
