@@ -11,7 +11,7 @@ A step to step guidance to set up a tracking experiment.
 3. Debug hint: use `ping hostname.local` in a terminal to see if a host is reachable, in case it does not connect to remote desktop.
 
 ## Configure the climate (Zeus):
-[Climate configuration manual](User-Guide:-Controlling-Climate.md)
+[[User Guide: Controlling Climate|User-Guide:-Controlling-Climate]]
 1. Copy your prepare `.season` file directly via usb or `scp localfolder/file.season username@forthost.local:remotefolder/`. An example file can be obtained like this:
 ```sh
 wget https://raw.githubusercontent.com/formicidae-tracker/zeus/master/examples/simple.season
@@ -37,11 +37,11 @@ leto-cli scan
 ```sh
 leto-cli stop leto.hostname
 ```
-3. A tracking configuration file (`.yml`) is used to configure the details described [here](link to config explanation). An example can be obtained like this:
+3. An example tracking configuration file (`.yml`) including setting explanations can be obtained like this:
 ```sh
 wget https://raw.githubusercontent.com/formicidae-tracker/leto/master/examples/tracking-experiment.yml
 ```
-4. Test-Mode (**will not record any data**): Prior to the experiment launch, the optics and the camera needs to be configured and adjusted. This process is described in [here](User-Guide:-Setting-up-the-camera-properly.md). Visual feedback on the image and tracking quality can be obtained in TEST-MODE by launching an experiment without experiment name (`experiment: `-line empty in the config file). This will open a live video feed with detection indication on the tracking host:
+4. Test-Mode (**will not record any data**): Prior to the experiment launch, the optics and the camera needs to be configured and adjusted. This process is described in the [[User-Guide: Setting up the camera properly|User-Guide:-Setting-up-the-camera-properly]]. Visual feedback on the image and tracking quality can be obtained in TEST-MODE by launching an experiment without experiment name (`experiment: `-line empty in the config file). This will open a live video feed with detection indication on the tracking host:
 ```sh
 leto-cli start -I leto.hostname tracking-experiment.yml
 ```
