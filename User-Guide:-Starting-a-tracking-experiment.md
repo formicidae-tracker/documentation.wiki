@@ -1,8 +1,8 @@
-A step to step guidance to set up a tracking experiment.
+A step to step guidance to set up a tracking experiment. In case of problems, check out the [[User Guide: Refilling the humidifier|User-Guide:-Refilling-the-humidifier]]
 ## Prepare the hardware:
 1. Ensure that the tracking host PC is running and connected to the serial bus of the tracking system, the LAN, the camera trigger and the camera.
 2. Ensure that the camera is connected (all 4 cables).
-3. If climate control is going to be used, ensure that the water level in the tank is sufficient.
+3. If climate control is going to be used, ensure that the water level in the tank is sufficient: [[User Guide: Debugging the setup|User-Guide:-Debugging-the-setup]]
 4. Ensure that all PCB boards are powered up. In this start configuration, the exhaust fans should be running constantly.
 
 ## Get access to a tracking host:
