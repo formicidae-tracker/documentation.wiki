@@ -16,6 +16,7 @@ The folder `hardware/firmware` contains the following firmware subfolders. Check
 * [celeano](https://github.com/formicidae-tracker/hardware/tree/master/firmware/celaeno)
 * [helios](https://github.com/formicidae-tracker/hardware/tree/master/firmware/helios)
 * [zeus](https://github.com/formicidae-tracker/hardware/tree/master/firmware/zeus)
+
 In general, it is done as follows:
 ```sh
 cd arke
