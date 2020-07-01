@@ -12,7 +12,7 @@ git submodule init
 git submodule update
 ```
 The folder `hardware/firmware` contains the following firmware folders. Check the links to the respective links for how to continue when programming the respective board:
-*[arke](https://github.com/formicidae-tracker/hardware/tree/master/firmware/arke)
-*[celeano](https://github.com/formicidae-tracker/hardware/tree/master/firmware/celeano)
-*[helios](https://github.com/formicidae-tracker/hardware/tree/master/firmware/helios)
-*[zeus](https://github.com/formicidae-tracker/hardware/tree/master/firmware/zeus)
+* [arke](https://github.com/formicidae-tracker/hardware/tree/master/firmware/arke)
+* [celeano](https://github.com/formicidae-tracker/hardware/tree/master/firmware/celeano)
+* [helios](https://github.com/formicidae-tracker/hardware/tree/master/firmware/helios)
+* [zeus](https://github.com/formicidae-tracker/hardware/tree/master/firmware/zeus)
