@@ -3,7 +3,7 @@ To compile and upload firmware for AVR chips, the following packages are require
 ```sh
 sudo apt install gcc-avr avr-libc  avrdude
 ```
-A AVR programmer, e.g. [this one](https://www.olimex.com/Products/AVR/Programmers/AVR-ISP-MK2/open-source-hardware) is required.
+An AVR programmer, e.g. [this one](https://www.olimex.com/Products/AVR/Programmers/AVR-ISP-MK2/open-source-hardware) is required.
 
 # Download, compile and upload the code
 ```sh
