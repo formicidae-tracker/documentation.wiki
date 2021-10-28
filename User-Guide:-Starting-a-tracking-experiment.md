@@ -35,7 +35,7 @@ leto-cli scan
 ```
 2. New experiments can only be launched on idle hosts. To stop an experiment, run:
 ```sh
-leto-cli stop leto.hostname
+leto-cli stop hostname
 ```
 3. An example tracking configuration file (`.yml`) including setting explanations can be obtained like this:
 ```sh
@@ -43,7 +43,7 @@ wget https://raw.githubusercontent.com/formicidae-tracker/leto/master/examples/t
 ```
 4. Test-Mode (**will not record any data**): Prior to the experiment launch, the optics and the camera needs to be configured and adjusted. This process is described in the [[User-Guide: Setting up the camera properly|User-Guide:-Setting-up-the-camera-properly]]. Visual feedback on the image and tracking quality can be obtained in TEST-MODE by launching an experiment without experiment name (`experiment: `-line empty in the config file). This will open a live video feed with detection indication on the tracking host:
 ```sh
-leto-cli start -I leto.hostname tracking-experiment.yml
+leto-cli start hostname tracking-experiment.yml
 ```
 5. It is recommended to create a tracking configuration file with the correct settings and a duplicate with no experiment name for test mode. When all adjustments are done, the experiment in test mode can be stopped and the actual experiment can be launched as described before, but using a file with a proper experiment name.
 
@@ -66,7 +66,7 @@ as well as a folder called `ants` containing a number of `png` files.
 ## Stop an experiment and transfer the data
 1. Stop the experiment from a setup PC:
 ```sh
-leto-cli stop leto.hostname
+leto-cli stop hostname
 ```
 2. Ensure that the host is idle:
 ```sh
