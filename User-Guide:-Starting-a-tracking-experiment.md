@@ -18,11 +18,11 @@ wget https://raw.githubusercontent.com/formicidae-tracker/zeus/master/examples/s
 ```
 2. Non-mandatory: Simulate the climate evolution, output is printed in the terminal:
 ```sh
-zeus -c simple.season simulate
+zeus-cli simulate hostname simple.season
 ```
 3. Launch zeus:
 ```sh
-zeus -c simple.season run
+zeus-cli start hostname simple.season
 ```
 4. Functionality check: Check if the light comes on and the exhaust fans stop. Check if the tracking host appears on the Olympus web app. It is normal that at the beginning errors will be shown, i.e. “Temperature/Humidity is not reachable” when the temperature to reach is the one already set (as the TS heater and humidifier are not going to switch on and thus will not communicate activity) or when the temperature to reach in a given time presents a too steep slope.
 
